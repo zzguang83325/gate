@@ -66,15 +66,15 @@ DEFAULT_OPTIMAL_API = ""
 # 占位符检测：命中任意一个就认为用户还没配置
 PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 
-# 20 个三网优选域名（443）+ 10 个高稳 8443 端口变体；运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
+# 20 个优选域名（443 与 8443 等多端口混合）；运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
 DEFAULT_EDGE_HOSTS = [
-    # 443 优选域名（20 个三网优化核心池）
+    # 优选域名池（443 与 8443/2053/2083/2087/2096 等端口混合）
    "cdn.7zz.cn:8443",
 "uspto.gov:2083",
 "www.blibli.com:8443",
 "www.carousell.sg:2053",
 "www.sloomb.com:2083",
-"www.mastervolt.com:8443"
+"www.mastervolt.com:8443",
 "cf.3666888.xyz:8443",
 "www.sage.com:2096",
 "www.shopify.com:2096",
